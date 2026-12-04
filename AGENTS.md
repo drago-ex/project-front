@@ -17,6 +17,7 @@ drago-ex/project requires. The workspace rules are in `../AGENTS.md`; dependenci
 - project-front-ui replaces `BasePresenter`, `BaseTemplate`, the layout, `Home` and `front.*` with the website
   design (`replace-once`); keep this package plain.
 - The layout prints `$description` as meta description (used by project-static-page).
+- The bare layout prints the flash messages itself (a `{foreach}` of alerts), so the website needs no widget package.
 
 ## Commands
 ```bash
