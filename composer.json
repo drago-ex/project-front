@@ -7,7 +7,7 @@
 		"php": ">=8.3 <9",
 		"drago-ex/translator": "^5.0",
 		"drago-ex/application": "^6.0",
-		"drago-ex/permission": "^2.0"
+		"drago-ex/permission": "^3.0"
 	},
 	"require-dev": {
 		"nette/tester": "^2.5",
