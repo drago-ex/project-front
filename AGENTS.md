@@ -14,7 +14,7 @@ drago-ex/project requires. The workspace rules are in `../AGENTS.md`; dependenci
 
 ## How it works
 - `BasePresenter` uses `TranslatorAdapter` and the `Authorization` trait of drago-ex/permission: every presenter is
-  checked by the ACL (page = action, `view` for `default`; signals by `PrivilegeResolver::forSignal()`), so each needs a resource in an
+  checked by the ACL (page = action; signals by `PrivilegeResolver::forSignal()`), so each needs a resource in an
   `acl.neon`. `Error4xxPresenter` of the project extends Nette's `Presenter` and is not checked.
 - project-front-ui replaces `BasePresenter`, `BaseTemplate`, the layout, `Home` and `front.*` with the website
   design (`replace-once`); keep this package plain.
